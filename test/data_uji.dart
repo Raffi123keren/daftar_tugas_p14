@@ -6,10 +6,10 @@ import 'package:daftar_tugas/features/tugas/data/task.dart';
 import 'package:daftar_tugas/features/tugas/data/task_repository.dart';
 import 'package:daftar_tugas/features/tugas/presentation/widgets/task_card.dart';
 
-class RepositoryUji implements TaskRepository {
+class RepositoryUji implements TaskRepository {  
   RepositoryUji(this.tasks);
 
-  final List<Task> tasks;
+  final List<Task> tasks; 
 
   @override
   List<Task> ambilDataAwal() => tasks;
@@ -18,7 +18,7 @@ class RepositoryUji implements TaskRepository {
 List<Task> enamTugas() {
   final hariIni = DateTime.now();
   return [
-    Task(
+    const Task(
       id: 'u1',
       title: 'Beli kuota',
       priority: PrioritasTugas.rendah,
@@ -41,13 +41,13 @@ List<Task> enamTugas() {
       priority: PrioritasTugas.tinggi,
       tenggat: hariIni.subtract(const Duration(days: 3)),
     ),
-    Task(
+    const Task(
       id: 'u5',
       title: 'Rapat himpunan',
       priority: PrioritasTugas.rendah,
       isDone: true,
     ),
-    Task(
+    const Task(
       id: 'u6',
       title: 'Revisi proposal',
       priority: PrioritasTugas.sedang,
